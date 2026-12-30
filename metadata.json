@@ -1,0 +1,6 @@
+{
+  "name": "Smart Garment Care Assistant",
+  "description": "Sustainable garment care guidance for washing, drying, ironing, and maintenance based on fabric composition and SDG 12 Responsible Consumption and Production, powered by Gemini File Search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
